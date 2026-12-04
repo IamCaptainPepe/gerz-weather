@@ -2,51 +2,7 @@
 <GETWEATHER>
 <MM>12</MM><DD>04</DD><YY>2026</YY>
 <City code="33041" locale="ru" latitude="52.43" longitude="30.99" title="Гомель" country="Беларусь" region="Гомельская обл.">
-<LocalTime timezone="3"><Year>2026</Year><Month>12</Month><Day>4</Day><Hour>8</Hour><Minute>3</Minute></LocalTime>
-<TODAY>
-<PHENOMENONS d="04.12.2026">
-<PHENOMEN d="04.12.2026" t="4" s="0">
-<T>1</T><Tmin>1</Tmin><Tmax>1</Tmax>
-<P>770</P><Pmin>770</Pmin><Pmax>771</Pmax>
-<W>3</W><Wmin>3</Wmin><Wmax>3</Wmax>
-<WMP>11</WMP>
-<S>95</S>
-<Pp>10</Pp>
-<DD>С-З</DD>
-<Day>4</Day><Month>12</Month><Year>2026</Year><Hour>21</Hour><Minute>0</Minute>
-</PHENOMEN>
-<PHENOMEN d="04.12.2026" t="3" s="0">
-<T>1</T><Tmin>1</Tmin><Tmax>1</Tmax>
-<P>770</P><Pmin>770</Pmin><Pmax>770</Pmax>
-<W>4</W><Wmin>3</Wmin><Wmax>4</Wmax>
-<WMP>13</WMP>
-<S>99</S>
-<Pp>10</Pp>
-<DD>С-З</DD>
-<Day>4</Day><Month>12</Month><Year>2026</Year><Hour>15</Hour><Minute>0</Minute>
-</PHENOMEN>
-<PHENOMEN d="04.12.2026" t="2" s="0">
-<T>1</T><Tmin>1</Tmin><Tmax>1</Tmax>
-<P>770</P><Pmin>770</Pmin><Pmax>770</Pmax>
-<W>4</W><Wmin>3</Wmin><Wmax>4</Wmax>
-<WMP>13</WMP>
-<S>98</S>
-<Pp>6</Pp>
-<DD>С-З</DD>
-<Day>4</Day><Month>12</Month><Year>2026</Year><Hour>9</Hour><Minute>0</Minute>
-</PHENOMEN>
-<PHENOMEN d="04.12.2026" t="1" s="0">
-<T>0</T><Tmin>-1</Tmin><Tmax>1</Tmax>
-<P>770</P><Pmin>769</Pmin><Pmax>770</Pmax>
-<W>2</W><Wmin>2</Wmin><Wmax>3</Wmax>
-<WMP>9</WMP>
-<S>92</S>
-<Pp>10</Pp>
-<DD>С-З</DD>
-<Day>4</Day><Month>12</Month><Year>2026</Year><Hour>3</Hour><Minute>0</Minute>
-</PHENOMEN>
-</PHENOMENONS>
-</TODAY>
+<LocalTime timezone="3"><Year>2026</Year><Month>12</Month><Day>4</Day><Hour>21</Hour><Minute>1</Minute></LocalTime>
 <TOMORROW>
 <PHENOMENONS d="05.12.2026">
 <PHENOMEN d="05.12.2026" t="4" s="0">
@@ -60,11 +16,11 @@
 <Day>5</Day><Month>12</Month><Year>2026</Year><Hour>21</Hour><Minute>0</Minute>
 </PHENOMEN>
 <PHENOMEN d="05.12.2026" t="3" s="0">
-<T>-1</T><Tmin>-2</Tmin><Tmax>0</Tmax>
-<P>775</P><Pmin>774</Pmin><Pmax>776</Pmax>
+<T>0</T><Tmin>-1</Tmin><Tmax>0</Tmax>
+<P>776</P><Pmin>775</Pmin><Pmax>777</Pmax>
 <W>2</W><Wmin>2</Wmin><Wmax>3</Wmax>
 <WMP>9</WMP>
-<S>96</S>
+<S>93</S>
 <Pp>6</Pp>
 <DD>С-В</DD>
 <Day>5</Day><Month>12</Month><Year>2026</Year><Hour>15</Hour><Minute>0</Minute>
@@ -74,9 +30,9 @@
 <P>773</P><Pmin>772</Pmin><Pmax>774</Pmax>
 <W>3</W><Wmin>3</Wmin><Wmax>3</Wmax>
 <WMP>11</WMP>
-<S>92</S>
-<Pp>10</Pp>
-<DD>Шт.</DD>
+<S>94</S>
+<Pp>6</Pp>
+<DD>С-З</DD>
 <Day>5</Day><Month>12</Month><Year>2026</Year><Hour>9</Hour><Minute>0</Minute>
 </PHENOMEN>
 <PHENOMEN d="05.12.2026" t="1" s="0">
@@ -84,7 +40,7 @@
 <P>772</P><Pmin>771</Pmin><Pmax>772</Pmax>
 <W>3</W><Wmin>3</Wmin><Wmax>3</Wmax>
 <WMP>11</WMP>
-<S>98</S>
+<S>97</S>
 <Pp>10</Pp>
 <DD>Шт.</DD>
 <Day>5</Day><Month>12</Month><Year>2026</Year><Hour>3</Hour><Minute>0</Minute>
