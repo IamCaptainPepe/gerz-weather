@@ -2,12 +2,12 @@
 <GETWEATHER>
 <MM>12</MM><DD>22</DD><YY>2026</YY>
 <City code="33041" locale="ru" latitude="52.43" longitude="30.99" title="Гомель" country="Беларусь" region="Гомельская обл.">
-<LocalTime timezone="3"><Year>2026</Year><Month>12</Month><Day>22</Day><Hour>0</Hour><Minute>51</Minute></LocalTime>
+<LocalTime timezone="3"><Year>2026</Year><Month>12</Month><Day>22</Day><Hour>14</Hour><Minute>24</Minute></LocalTime>
 <TODAY>
 <PHENOMENONS d="22.12.2026">
 <PHENOMEN d="22.12.2026" t="4" s="0">
 <T>6</T><Tmin>6</Tmin><Tmax>7</Tmax>
-<P>764</P><Pmin>763</Pmin><Pmax>764</Pmax>
+<P>764</P><Pmin>764</Pmin><Pmax>765</Pmax>
 <W>3</W><Wmin>3</Wmin><Wmax>3</Wmax>
 <WMP>11</WMP>
 <S>100</S>
@@ -16,7 +16,7 @@
 <Day>22</Day><Month>12</Month><Year>2026</Year><Hour>21</Hour><Minute>0</Minute>
 </PHENOMEN>
 <PHENOMEN d="22.12.2026" t="3" s="0">
-<T>7</T><Tmin>6</Tmin><Tmax>8</Tmax>
+<T>8</T><Tmin>7</Tmin><Tmax>8</Tmax>
 <P>763</P><Pmin>763</Pmin><Pmax>763</Pmax>
 <W>2</W><Wmin>2</Wmin><Wmax>3</Wmax>
 <WMP>9</WMP>
@@ -50,10 +50,10 @@
 <TOMORROW>
 <PHENOMENONS d="23.12.2026">
 <PHENOMEN d="23.12.2026" t="4" s="0">
-<T>2</T><Tmin>2</Tmin><Tmax>2</Tmax>
+<T>2</T><Tmin>2</Tmin><Tmax>3</Tmax>
 <P>766</P><Pmin>766</Pmin><Pmax>767</Pmax>
-<W>4</W><Wmin>3</Wmin><Wmax>4</Wmax>
-<WMP>13</WMP>
+<W>3</W><Wmin>3</Wmin><Wmax>3</Wmax>
+<WMP>11</WMP>
 <S>100</S>
 <Pp>10</Pp>
 <DD>Ю</DD>
@@ -74,18 +74,18 @@
 <P>766</P><Pmin>765</Pmin><Pmax>766</Pmax>
 <W>4</W><Wmin>4</Wmin><Wmax>4</Wmax>
 <WMP>14</WMP>
-<S>100</S>
-<Pp>10</Pp>
+<S>99</S>
+<Pp>4</Pp>
 <DD>Ю-В</DD>
 <Day>23</Day><Month>12</Month><Year>2026</Year><Hour>9</Hour><Minute>0</Minute>
 </PHENOMEN>
 <PHENOMEN d="23.12.2026" t="1" s="0">
 <T>4</T><Tmin>3</Tmin><Tmax>6</Tmax>
-<P>764</P><Pmin>764</Pmin><Pmax>765</Pmax>
+<P>765</P><Pmin>765</Pmin><Pmax>765</Pmax>
 <W>4</W><Wmin>3</Wmin><Wmax>4</Wmax>
 <WMP>13</WMP>
 <S>100</S>
-<Pp>10</Pp>
+<Pp>4</Pp>
 <DD>Ю-В</DD>
 <Day>23</Day><Month>12</Month><Year>2026</Year><Hour>3</Hour><Minute>0</Minute>
 </PHENOMEN>
